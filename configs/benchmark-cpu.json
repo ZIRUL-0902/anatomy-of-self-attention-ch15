@@ -1,0 +1,43 @@
+{
+  "device": "cpu",
+  "seed": 42,
+  "batch_size": 1,
+  "query_heads": 8,
+  "head_dimension": 64,
+  "value_head_dimension": 64,
+  "model_dimension": 512,
+  "sequence_lengths": [
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "dtype": "float32",
+  "warmup_iterations": 10,
+  "measured_iterations": 30,
+  "dropout": 0,
+  "window_size": 128,
+  "cpu_threads": 1,
+  "query_block_size": 128,
+  "key_block_size": 128,
+  "prompt_length": 128,
+  "decode_passes": 32,
+  "quick": {
+    "query_heads": 4,
+    "head_dimension": 32,
+    "value_head_dimension": 32,
+    "model_dimension": 128,
+    "sequence_lengths": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "warmup_iterations": 3,
+    "measured_iterations": 10,
+    "prompt_length": 32,
+    "decode_passes": 8
+  }
+}
+
